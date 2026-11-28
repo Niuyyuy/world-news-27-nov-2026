@@ -9,45 +9,62 @@
 [![reward](https://make.fun/badge/news-image-20261127/Niuyyuy/world-news-27-nov-2026/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 One dense front page that packs the whole of Friday 27 November 2026
-into a single 1024×1024 image: **59 items** — 51 stories grouped into
-seven sections plus eight extra briefs — each one checked against a
-source dated that day. This is the morning floor entry; a rebuild from
-the full day follows in the evening.
+into a single 1024×1024 image: **62 items** — 50 stories grouped into
+seven sections plus twelve extra briefs — each one checked against a
+source dated that day. This is the full-day rebuild: it re-verifies the
+morning floor entry, fixes four errors in it, and adds the afternoon
+and evening developments the morning build could not see.
 
 ## What happened on 27 November
 
 The day opened with Russia firing 155 drones at Ukraine overnight —
-110 shot down, strikes at 27 sites — as Kyiv warned of another mass
-attack on its energy grid. In Brussels, EU leaders ended a 12-hour
-summit with no deal on the 2028–34 budget or a €45bn loan for Ukraine,
-pushing both to December. In the Gulf, Iran's Revolutionary Guards said
-two tankers struck mines in the Strait of Hormuz, and the US disabled a
-ship breaching its blockade of Iranian ports, sending Brent crude
-toward $97.
+83 of them jet-powered Shaheds — while Kyiv said it had shot down one
+with a laser for the first time and Estonia scrambled NATO jets. In
+Brussels, EU leaders ended a 12-hour summit with no deal on the
+2028–34 budget or a €45bn loan for Ukraine, pushing both to a
+17–18 December summit; the ECB named Spain's Hernández de Cos as its
+next president. In the Gulf, Iran's Guards said two tankers struck
+mines in the Strait of Hormuz, Houthi strikes hit two Saudi refineries,
+and Brent crude neared $97.
 
 In Gaza, an Israeli dawn strike targeted the Hamas chief's last
-surviving son, who lived, while four Palestinians were killed across
-the Strip. China sent 30 aircraft around Taiwan on the eve of its
-local elections, and satellite images showed it rehearsing a Taiwan
-landing with civilian ships linked into a floating bridge. A
-Thanksgiving nor'easter left more than 900,000 Americans without power
-and pushed the 100th Macy's parade to Saturday, the first postponement
-in its history. The UN warned hunger will worsen in 16 hotspots, and
+surviving son, who lived, while at least four Palestinians were killed
+across the Strip. China sent 30 aircraft around Taiwan on the eve of
+its local elections. A Thanksgiving nor'easter left more than 800,000
+Americans without power and pushed the 100th Macy's parade to Saturday,
+the first postponement in its history. Norse Atlantic filed for
+bankruptcy as Iran-war fuel costs crushed airlines, SAP weighed 10,000
+job cuts, and the UN warned hunger will worsen in 16 hotspots while
 Congo's Ebola outbreak passed 12,000 cases.
 
-## The 59 items at a glance
+## The 62 items at a glance
 
 | Section | Stories |
 | --- | ---: |
-| Europe & Ukraine | 9 |
-| Middle East | 8 |
+| Europe & Ukraine | 8 |
+| Middle East | 7 |
 | Asia-Pacific | 8 |
-| Americas | 9 |
-| Africa | 7 |
-| Economy & Markets | 5 |
+| Americas | 8 |
+| Africa | 8 |
+| Economy & Markets | 6 |
 | Science, Tech & Sport | 5 |
-| Also in brief | 8 |
-| **Total** | **59** |
+| Also in brief | 12 |
+| **Total** | **62** |
+
+## What changed since the floor entry
+
+Four errors in the morning build were fixed: the EU budget figure
+(the Commission proposed nearly €2tn, not €1.6tn), the storm outage
+count (over 800,000, not 900,000), the SAP item (the company is
+weighing cuts of at least 10,000 jobs, not cutting them outright),
+and the Gaza strike wording (several wounded, no deaths). New
+late-day stories added: Estonia scrambling NATO jets, Ukraine's first
+laser shoot-down of a jet drone, Kyiv's strikes on Russian refineries,
+the ECB naming de Cos, the Bangkok oil depot blast, Norse Atlantic's
+bankruptcy, the US approving a $622m F-16 sustainment deal for
+Ukraine, Brazil picking a new finance minister, Myanmar refusing ICJ
+measures, and North Korean border crossings. The Nvidia-chip item was
+dropped: its reporting predates 27 November.
 
 ## How the image is made
 
